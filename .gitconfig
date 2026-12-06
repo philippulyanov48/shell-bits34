@@ -1,0 +1,6 @@
+[user]
+	name = Philipp Ulyanov
+	email = tyrekasteppelloyirede38@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
